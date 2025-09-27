@@ -1,0 +1,48 @@
+section{
+    height: 100%;
+    width: 100%;
+    padding: 1rem;
+}
+
+section .posts{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+section .posts .post{
+    width: 15rem;
+    display: flex;
+    gap: 0.7rem;
+    padding: 1rem;
+    flex-direction: column;
+    background-color: #edecec;
+}
+section .posts .post img{
+    width: 100%;
+    border-radius: 1rem;
+}
+section .posts .post button{
+    background-color: blue;
+    border: none;
+    padding: 0.3rem 0.9rem;
+    color: white;
+    width: fit-content;
+    border-radius: 0.2rem;
+}
+header{
+    display: flex;
+    justify-content: end;
+    padding: 1rem;
+}
+button{
+    background-color: blue;
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+button:active{
+    scale: 0.95;
+}
